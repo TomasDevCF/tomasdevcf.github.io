@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>TommDev - Roblox Game Developer & UI Designer</title>
+<meta name="description" content="TommDev builds Roblox games and designs their interfaces. 10M+ visits across shipped games.">
+<meta property="og:title" content="TommDev - Roblox Game Developer & UI Designer">
+<meta property="og:description" content="Roblox games and interfaces. 10M+ visits across shipped games.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#000000">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=2">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<script src="main.js?v=3" defer></script>
+</head>
+<body>
+<a class="skip" href="#work" data-i18n="skip">Skip to work</a>
+
+<header class="bar">
+  <a class="bar-mark" href="#top"><img src="assets/logo.webp" width="256" height="127" alt="">TommDev</a>
+  <nav aria-label="Main">
+    <a href="#work" data-i18n="nav.work">Games</a>
+    <a href="#ui" data-i18n="nav.ui">Interfaces</a>
+    <a href="#about" data-i18n="nav.about">About</a>
+    <a href="#contact" data-i18n="nav.contact">Contact</a>
+  </nav>
+  <button class="lang" type="button" id="lang" aria-label="Cambiar a español">ES</button>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <h1 class="hero-name"><span>TommDev</span></h1>
+    <div class="hero-body">
+      <div>
+        <p class="hero-role" data-i18n="hero.role">Roblox game developer and UI designer.</p>
+        <p class="hero-text" data-i18n="hero.text">I write the systems that run a game and design the screens players touch. Based in Córdoba, Argentina.</p>
+        <p class="hero-open" data-i18n="hero.open">Open to full-time, part-time and commissions.</p>
+        <div class="hero-actions">
+          <button class="btn btn-solid copy-discord" type="button" data-i18n="cta.copy">Copy Discord: tommdev</button>
+          <a class="btn" href="#work" data-i18n="cta.work">See my work</a>
+        </div>
+        <p class="copy-status" role="status" aria-live="polite"></p>
+      </div>
+      <img class="hero-avatar" src="assets/avatar.webp" width="700" height="944" alt="TommDev's Roblox avatar, a cat in a black suit tipping his hat" data-i18n-alt="hero.avatar">
+    </div>
+  </section>
+
+  <section class="dark" id="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <h2 class="section-title" id="work-title" data-i18n="work.title">Shipped games</h2>
+      <p class="section-lead" data-i18n="work.lead">Two live games with Midnite Studio, 10.4 million visits between them.</p>
+
+      <article class="game">
+        <div class="game-media">
+          <img class="game-main" src="assets/deepdive/thumb1.webp" width="767" height="432" alt="Deep Dive [RNG] gameplay screenshot" data-i18n-alt="dd.alt">
+          <div class="game-thumbs" role="group" aria-label="Deep Dive screenshots" data-i18n-label="dd.thumbs">
+            <button type="button" aria-pressed="true" data-src="assets/deepdive/thumb1.webp"><img src="assets/deepdive/thumb1.webp" alt="1" width="767" height="432" loading="lazy"></button>
+            <button type="button" aria-pressed="false" data-src="assets/deepdive/thumb2.webp"><img src="assets/deepdive/thumb2.webp" alt="2" width="767" height="432" loading="lazy"></button>
+            <button type="button" aria-pressed="false" data-src="assets/deepdive/thumb3.webp"><img src="assets/deepdive/thumb3.webp" alt="3" width="767" height="432" loading="lazy"></button>
+            <button type="button" aria-pressed="false" data-src="assets/deepdive/thumb4.webp"><img src="assets/deepdive/thumb4.webp" alt="4" width="767" height="432" loading="lazy"></button>
+          </div>
+        </div>
+        <div class="game-info">
+          <div class="game-head">
+            <img class="game-icon" src="assets/deepdive/icon.webp" width="512" height="512" alt="" loading="lazy">
+            <h3>Deep Dive [RNG]</h3>
+          </div>
+          <p class="game-role" data-i18n="dd.role">All of the UI and about 90% of the code.</p>
+          <p data-i18n="dd.text">The game concept was mine. I built every system and made the monetization decisions.</p>
+          <dl class="stats">
+            <div><dt data-i18n="stat.visits">Visits</dt><dd>1.27M</dd></div>
+            <div><dt data-i18n="stat.ccu">Peak CCU</dt><dd>1K</dd></div>
+            <div><dt data-i18n="stat.favs">Favorites</dt><dd>71K</dd></div>
+            <div><dt data-i18n="stat.likes">Likes</dt><dd>96.6%</dd></div>
+          </dl>
+          <a class="btn btn-light" href="https://www.roblox.com/games/116458420309998/Deep-Dive" target="_blank" rel="noopener noreferrer" data-i18n="cta.play">Play on Roblox</a>
+        </div>
+      </article>
+
+      <article class="game">
+        <div class="game-media">
+          <img class="game-main" src="assets/skate/thumb1.webp" width="767" height="432" alt="+1 Skate Trickz Escape gameplay screenshot" data-i18n-alt="sk.alt">
+          <div class="game-thumbs" role="group" aria-label="+1 Skate Trickz Escape screenshots" data-i18n-label="sk.thumbs">
+            <button type="button" aria-pressed="true" data-src="assets/skate/thumb1.webp"><img src="assets/skate/thumb1.webp" alt="1" width="767" height="432" loading="lazy"></button>
+            <button type="button" aria-pressed="false" data-src="assets/skate/thumb2.webp"><img src="assets/skate/thumb2.webp" alt="2" width="767" height="432" loading="lazy"></button>
+            <button type="button" aria-pressed="false" data-src="assets/skate/thumb3.webp"><img src="assets/skate/thumb3.webp" alt="3" width="767" height="432" loading="lazy"></button>
+            <button type="button" aria-pressed="false" data-src="assets/skate/thumb4.webp"><img src="assets/skate/thumb4.webp" alt="4" width="767" height="432" loading="lazy"></button>
+            <button type="button" aria-pressed="false" data-src="assets/skate/thumb5.webp"><img src="assets/skate/thumb5.webp" alt="5" width="767" height="432" loading="lazy"></button>
+          </div>
+        </div>
+        <div class="game-info">
+          <div class="game-head">
+            <img class="game-icon" src="assets/skate/icon.webp" width="512" height="512" alt="" loading="lazy">
+            <h3>+1 Skate Trickz Escape</h3>
+          </div>
+          <p class="game-role" data-i18n="sk.role">Core skateboarding system, other gameplay systems and LiveOps.</p>
+          <p data-i18n="sk.text">I tuned the skateboard until it felt good to ride and built it so the same system works for arcade or realistic games. I also helped ship the live updates.</p>
+          <dl class="stats">
+            <div><dt data-i18n="stat.visits">Visits</dt><dd>9.17M</dd></div>
+            <div><dt data-i18n="stat.ccu">Peak CCU</dt><dd>~8K</dd></div>
+            <div><dt data-i18n="stat.favs">Favorites</dt><dd>28K</dd></div>
+          </dl>
+          <a class="btn btn-light" href="https://www.roblox.com/games/102634789256918/1-Skate-Trickz-Escape" target="_blank" rel="noopener noreferrer" data-i18n="cta.play">Play on Roblox</a>
+        </div>
+      </article>
+      <p class="note" data-i18n="work.note">Visits, favorites and likes from public Roblox data, November 2026.</p>
+    </div>
+  </section>
+
+  <section id="ui" aria-labelledby="ui-title">
+    <div class="wrap">
+      <h2 class="section-title" id="ui-title" data-i18n="ui.title">Interfaces</h2>
+      <p class="section-lead" data-i18n="ui.lead">Menus, shops and HUDs in four styles. Some shipped, some are concepts. Click one to see it full size.</p>
+      <div class="ui-style">
+        <div class="ui-style-head">
+          <h3 data-i18n="f.stud">Stud</h3>
+          <p class="slide-count" aria-live="polite">1 / 6</p>
+        </div>
+        <div class="slider">
+          <button type="button" class="slide-prev" aria-label="Previous Stud interfaces" data-i18n-label="s.prev.stud"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+          <button type="button" class="slide-next" aria-label="Next Stud interfaces" data-i18n-label="s.next.stud"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+          <ul class="track">
+            <li><button type="button" data-full="assets/ui/stud-1.webp"><img src="assets/ui/stud-1-sm.webp" width="720" height="585" loading="lazy" alt=""><span data-i18n="c.stud1">Exclusive shop, supporter pack</span></button></li>
+            <li><button type="button" data-full="assets/ui/stud-2.webp"><img src="assets/ui/stud-2-sm.webp" width="720" height="585" loading="lazy" alt=""><span data-i18n="c.stud2">Exclusive shop, boosts</span></button></li>
+            <li><button type="button" data-full="assets/ui/stud-3.webp"><img src="assets/ui/stud-3-sm.webp" width="720" height="585" loading="lazy" alt=""><span data-i18n="c.stud3">Money packs and codes</span></button></li>
+            <li><button type="button" data-full="assets/ui/stud-4.webp"><img src="assets/ui/stud-4-sm.webp" width="720" height="585" loading="lazy" alt=""><span data-i18n="c.stud4">Rebirth</span></button></li>
+            <li><button type="button" data-full="assets/ui/stud-5.webp"><img src="assets/ui/stud-5-sm.webp" width="720" height="585" loading="lazy" alt=""><span data-i18n="c.stud5">Submarines</span></button></li>
+            <li><button type="button" data-full="assets/ui/stud-6.webp"><img src="assets/ui/stud-6-sm.webp" width="720" height="585" loading="lazy" alt=""><span data-i18n="c.stud6">Inventory</span></button></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ui-style">
+        <div class="ui-style-head">
+          <h3 data-i18n="f.cartoon">Cartoon</h3>
+          <p class="slide-count" aria-live="polite">1 / 5</p>
+        </div>
+        <div class="slider">
+          <button type="button" class="slide-prev" aria-label="Previous Cartoon interfaces" data-i18n-label="s.prev.cartoon"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+          <button type="button" class="slide-next" aria-label="Next Cartoon interfaces" data-i18n-label="s.next.cartoon"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+          <ul class="track">
+            <li><button type="button" data-full="assets/ui/cartoon-1.webp"><img src="assets/ui/cartoon-1-sm.webp" width="720" height="400" loading="lazy" alt=""><span data-i18n="c.cartoon1">Pet backpack</span></button></li>
+            <li><button type="button" data-full="assets/ui/cartoon-2.webp"><img src="assets/ui/cartoon-2-sm.webp" width="720" height="396" loading="lazy" alt=""><span data-i18n="c.cartoon2">Rebirth</span></button></li>
+            <li><button type="button" data-full="assets/ui/cartoon-3.webp"><img src="assets/ui/cartoon-3-sm.webp" width="720" height="398" loading="lazy" alt=""><span data-i18n="c.cartoon3">Settings</span></button></li>
+            <li><button type="button" data-full="assets/ui/cartoon-4.webp"><img src="assets/ui/cartoon-4-sm.webp" width="720" height="396" loading="lazy" alt=""><span data-i18n="c.cartoon4">Store, server luck</span></button></li>
+            <li><button type="button" data-full="assets/ui/cartoon-5.webp"><img src="assets/ui/cartoon-5-sm.webp" width="720" height="400" loading="lazy" alt=""><span data-i18n="c.cartoon5">Main HUD</span></button></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ui-style">
+        <div class="ui-style-head">
+          <h3 data-i18n="f.pixel">Pixel art</h3>
+          <p class="slide-count" aria-live="polite">1 / 5</p>
+        </div>
+        <div class="slider">
+          <button type="button" class="slide-prev" aria-label="Previous Pixel art interfaces" data-i18n-label="s.prev.pixel"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+          <button type="button" class="slide-next" aria-label="Next Pixel art interfaces" data-i18n-label="s.next.pixel"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+          <ul class="track">
+            <li><button type="button" data-full="assets/ui/pixel-1.webp"><img src="assets/ui/pixel-1-sm.webp" width="720" height="585" loading="lazy" alt=""><span data-i18n="c.pixel1">Shop, featured packs</span></button></li>
+            <li><button type="button" data-full="assets/ui/pixel-2.webp"><img src="assets/ui/pixel-2-sm.webp" width="720" height="585" loading="lazy" alt=""><span data-i18n="c.pixel2">Shop, gamepasses</span></button></li>
+            <li><button type="button" data-full="assets/ui/pixel-3.webp"><img src="assets/ui/pixel-3-sm.webp" width="720" height="585" loading="lazy" alt=""><span data-i18n="c.pixel3">Rebirth</span></button></li>
+            <li><button type="button" data-full="assets/ui/pixel-4.webp"><img src="assets/ui/pixel-4-sm.webp" width="720" height="585" loading="lazy" alt=""><span data-i18n="c.pixel4">Quests</span></button></li>
+            <li><button type="button" data-full="assets/ui/pixel-5.webp"><img src="assets/ui/pixel-5-sm.webp" width="720" height="585" loading="lazy" alt=""><span data-i18n="c.pixel5">Skill tree</span></button></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ui-style">
+        <div class="ui-style-head">
+          <h3 data-i18n="f.anime">Anime</h3>
+          <p class="slide-count" aria-live="polite">1 / 2</p>
+        </div>
+        <div class="slider">
+          <button type="button" class="slide-prev" aria-label="Previous Anime interfaces" data-i18n-label="s.prev.anime"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+          <button type="button" class="slide-next" aria-label="Next Anime interfaces" data-i18n-label="s.next.anime"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+          <ul class="track">
+            <li><button type="button" data-full="assets/ui/anime-1.webp"><img src="assets/ui/anime-1-sm.webp" width="720" height="487" loading="lazy" alt=""><span data-i18n="c.anime1">Units inventory</span></button></li>
+            <li><button type="button" data-full="assets/ui/anime-2.webp"><img src="assets/ui/anime-2-sm.webp" width="720" height="498" loading="lazy" alt=""><span data-i18n="c.anime2">Gamepass store</span></button></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="soft" id="about" aria-labelledby="about-title">
+    <div class="wrap about">
+      <div>
+        <h2 class="section-title" id="about-title" data-i18n="about.title">About</h2>
+        <p class="about-text" data-i18n="about.text">I started making games four years ago and have been designing UI for the last one. I like to keep learning, keep shipping and get a little better on every project.</p>
+      </div>
+      <dl class="skills">
+        <div><dt data-i18n="sk1.t">Programming</dt><dd data-i18n="sk1.d">Luau, custom pathfinding, FPS systems, "Steal a" style systems, skateboarding physics, and the packages that make shipping faster.</dd></div>
+        <div><dt data-i18n="sk2.t">UI and UX</dt><dd data-i18n="sk2.d">Pixel art, stud, anime and cartoon styles, from HUDs to shops and inventories.</dd></div>
+        <div><dt data-i18n="sk3.t">Also</dt><dd data-i18n="sk3.d">Building and some 3D modeling.</dd></div>
+        <div><dt data-i18n="sk4.t">Tools</dt><dd>Roblox Studio, Figma, Visual Studio Code</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="dark contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <h2 class="contact-title" id="contact-title" data-i18n="contact.title">Have a game in mind?</h2>
+      <p class="contact-text" data-i18n="contact.text">Message me on Discord. Rates depend on the project.</p>
+      <button class="discord copy-discord" type="button" aria-describedby="discord-hint">tommdev</button>
+      <p class="contact-hint" id="discord-hint" data-i18n="contact.hint">Click to copy the username</p>
+      <p class="copy-status" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>TommDev 2026</p>
+</footer>
+
+<dialog class="viewer" id="viewer" aria-labelledby="viewer-cap">
+  <figure>
+    <img id="viewer-img" alt="">
+    <figcaption id="viewer-cap"></figcaption>
+  </figure>
+  <div class="viewer-nav">
+    <button type="button" id="viewer-prev" data-i18n="v.prev">Previous</button>
+    <button type="button" id="viewer-next" data-i18n="v.next">Next</button>
+    <button type="button" id="viewer-close" data-i18n="v.close">Close</button>
+  </div>
+</dialog>
+</body>
+</html>
