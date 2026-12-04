@@ -12,9 +12,9 @@
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#000000">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="styles.css?v=3">
 <link rel="icon" href="assets/favicon.png" type="image/png">
-<script src="main.js?v=3" defer></script>
+<script src="main.js?v=4" defer></script>
 </head>
 <body>
 <a class="skip" href="#work" data-i18n="skip">Skip to work</a>
@@ -24,6 +24,7 @@
   <nav aria-label="Main">
     <a href="#work" data-i18n="nav.work">Games</a>
     <a href="#ui" data-i18n="nav.ui">Interfaces</a>
+    <a href="#systems" data-i18n="nav.systems">Systems</a>
     <a href="#about" data-i18n="nav.about">About</a>
     <a href="#contact" data-i18n="nav.contact">Contact</a>
   </nav>
@@ -39,7 +40,8 @@
         <p class="hero-text" data-i18n="hero.text">I write the systems that run a game and design the screens players touch. Based in Córdoba, Argentina.</p>
         <p class="hero-open" data-i18n="hero.open">Open to full-time, part-time and commissions.</p>
         <div class="hero-actions">
-          <button class="btn btn-solid copy-discord" type="button" data-i18n="cta.copy">Copy Discord: tommdev</button>
+          <a class="btn btn-solid" href="https://discord.com/users/516678522345881601" target="_blank" rel="noopener noreferrer" data-i18n="cta.dm">Open Discord profile</a>
+          <button class="btn copy-discord" type="button" data-i18n="cta.copy">Copy Discord: tommdev</button>
           <a class="btn" href="#work" data-i18n="cta.work">See my work</a>
         </div>
         <p class="copy-status" role="status" aria-live="polite"></p>
@@ -183,6 +185,53 @@
     </div>
   </section>
 
+  <section class="dark" id="systems" aria-labelledby="systems-title">
+    <div class="wrap">
+      <h2 class="section-title" id="systems-title" data-i18n="sys.title">Systems I build</h2>
+      <p class="section-lead" data-i18n="sys.lead">Server-authoritative where it matters, built to resist exploiters and grow with the game. I can work in my own framework or inside yours.</p>
+      <ul class="systems">
+        <li>
+          <h3 data-i18n="sys1.t">Saving and leaderboards</h3>
+          <p data-i18n="sys1.d">Player data that saves safely between sessions, plus global and per-server leaderboards.</p>
+          <p class="shipped" data-i18n="ship.dd">Shipped in Deep Dive</p>
+        </li>
+        <li>
+          <h3 data-i18n="sys2.t">Shops and RNG</h3>
+          <p data-i18n="sys2.d">Shops, gamepasses, developer products and luck-based rolls, with boosts and server luck.</p>
+          <p class="shipped" data-i18n="ship.dd">Shipped in Deep Dive</p>
+        </li>
+        <li>
+          <h3 data-i18n="sys3.t">Progression and inventories</h3>
+          <p data-i18n="sys3.d">Levels, rebirths, quests and skill trees, plus inventories for pets, units and items.</p>
+          <p class="shipped" data-i18n="ship.dd">Shipped in Deep Dive</p>
+        </li>
+        <li>
+          <h3 data-i18n="sys4.t">Gameplay mechanics</h3>
+          <p data-i18n="sys4.d">Abilities, combat, FPS systems, "Steal a" style loops and physics that feel good to control.</p>
+          <p class="shipped" data-i18n="ship.sk">Skate physics shipped in Skate Trickz</p>
+        </li>
+        <li>
+          <h3 data-i18n="sys5.t">NPCs and AI</h3>
+          <p data-i18n="sys5.d">Enemies and NPCs with custom pathfinding and behavior that holds up with many on screen.</p>
+        </li>
+        <li>
+          <h3 data-i18n="sys6.t">Rounds and live ops</h3>
+          <p data-i18n="sys6.d">Round loops, matchmaking, admin tools and live updates after launch.</p>
+          <p class="shipped" data-i18n="ship.live">Live updates shipped in Skate Trickz</p>
+        </li>
+        <li>
+          <h3 data-i18n="sys7.t">UI scripting</h3>
+          <p data-i18n="sys7.d">Animated menus wired to real game data, working on phone, PC and console.</p>
+          <p class="shipped" data-i18n="ship.dd">Shipped in Deep Dive</p>
+        </li>
+        <li>
+          <h3 data-i18n="sys8.t">Performance and bug fixes</h3>
+          <p data-i18n="sys8.d">Finding the cause of lag, memory leaks and broken features in games that are already live.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
   <section class="soft" id="about" aria-labelledby="about-title">
     <div class="wrap about">
       <div>
@@ -204,6 +253,7 @@
       <p class="contact-text" data-i18n="contact.text">Message me on Discord. Rates depend on the project.</p>
       <button class="discord copy-discord" type="button" aria-describedby="discord-hint">tommdev</button>
       <p class="contact-hint" id="discord-hint" data-i18n="contact.hint">Click to copy the username</p>
+      <a class="btn btn-light contact-open" href="https://discord.com/users/516678522345881601" target="_blank" rel="noopener noreferrer" data-i18n="cta.dm">Open Discord profile</a>
       <p class="copy-status" role="status" aria-live="polite"></p>
     </div>
   </section>

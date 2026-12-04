@@ -108,7 +108,7 @@ section { padding: clamp(64px, 9vw, 120px) 0; }
 .soft { background: var(--soft); }
 
 .section-title { font-weight: 800; font-stretch: 125%; font-size: clamp(2.2rem, 5.5vw, 4.25rem); line-height: 1; letter-spacing: -.04em; }
-.section-lead { margin-top: 14px; max-width: 56ch; color: var(--mute); font-size: 1.125rem; }
+.section-lead { margin-top: 14px; max-width: 56ch; text-wrap: pretty; color: var(--mute); font-size: 1.125rem; }
 .dark .section-lead { color: var(--mute-dark); }
 
 .game {
@@ -168,6 +168,16 @@ section { padding: clamp(64px, 9vw, 120px) 0; }
 .track img { height: var(--slide-h); width: auto; max-width: calc(100vw - 2 * var(--gutter)); object-fit: cover; border-radius: var(--radius); border: 1px solid var(--rule); }
 .track span { display: block; padding: 10px 2px 0; font-size: .95rem; font-weight: 600; }
 
+.systems {
+  list-style: none; margin: clamp(40px, 6vw, 72px) 0 0; padding: 0;
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(32px, 6vw, 96px);
+}
+.systems li { padding: 24px 0 32px; border-top: 1px solid #333; }
+.systems h3 { font-weight: 800; font-stretch: 112%; font-size: clamp(1.3rem, 2.2vw, 1.7rem); line-height: 1.15; letter-spacing: -.02em; }
+.systems p { margin-top: 8px; color: var(--mute-dark); max-width: 46ch; }
+.systems .shipped { margin-top: 14px; color: var(--paper); font-size: .9rem; font-weight: 650; }
+
 .about { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(32px, 6vw, 96px); }
 .about-text { margin-top: 24px; font-size: clamp(1.2rem, 2vw, 1.45rem); line-height: 1.5; max-width: 34ch; }
 .skills div { padding: 20px 0; border-top: 1.5px solid var(--ink); }
@@ -184,6 +194,7 @@ section { padding: clamp(64px, 9vw, 120px) 0; }
   text-decoration: underline; text-decoration-thickness: .06em; text-underline-offset: .12em;
 }
 .discord:hover { text-decoration-thickness: .12em; }
+.contact-open { margin-top: 24px; }
 .contact-hint { margin-top: 8px; color: var(--mute-dark); font-size: .95rem; }
 
 .foot { padding: 24px var(--gutter); background: var(--ink); color: var(--mute-dark); border-top: 1px solid #333; font-size: .9rem; }
@@ -202,7 +213,7 @@ section { padding: clamp(64px, 9vw, 120px) 0; }
 @media (max-width: 860px) {
   .bar nav { display: none; }
   .lang { margin-left: auto; }
-  .hero-body, .game, .about { grid-template-columns: 1fr; }
+  .hero-body, .game, .about, .systems { grid-template-columns: 1fr; }
   .hero-avatar { max-width: 220px; margin-top: 0; }
 }
 
